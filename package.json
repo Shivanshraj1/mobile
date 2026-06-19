@@ -1,0 +1,9 @@
+{
+  "name": "customer-service-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A dependency-free, simple NLP customer service chatbot.",
+  "scripts": {
+    "test": "node test-chatbot.js"
+  }
+}

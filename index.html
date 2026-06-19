@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple NLP-powered customer service chatbot demo.">
+  <title>HelpDesk AI | Customer Support</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="intro-panel">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </div>
+        <span>HelpDesk AI</span>
+      </div>
+
+      <div class="intro-copy">
+        <p class="eyebrow">CUSTOMER CARE, SIMPLIFIED</p>
+        <h1>Support that feels <span>human.</span></h1>
+        <p class="intro-text">
+          Get quick answers about orders, returns, payments, shipping, and more.
+          Our virtual assistant is ready whenever you are.
+        </p>
+
+        <div class="benefits">
+          <article class="benefit-card">
+            <div class="benefit-icon">24</div>
+            <div>
+              <h2>Always available</h2>
+              <p>Instant help, day or night.</p>
+            </div>
+          </article>
+          <article class="benefit-card">
+            <div class="benefit-icon">✓</div>
+            <div>
+              <h2>Quick resolutions</h2>
+              <p>Clear answers without the wait.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <p class="intro-footer">Simple NLP chatbot demo · Built with JavaScript</p>
+    </section>
+
+    <section class="chat-panel" aria-label="Customer support chat">
+      <div class="chat-card">
+        <header class="chat-header">
+          <div class="agent">
+            <div class="agent-avatar" aria-hidden="true">
+              <svg viewBox="0 0 48 48" role="img">
+                <path d="M13 22a11 11 0 0 1 22 0v8H13z" fill="currentColor" opacity=".18"/>
+                <circle cx="24" cy="19" r="8" fill="currentColor"/>
+                <rect x="10" y="23" width="5" height="12" rx="2.5" fill="currentColor"/>
+                <rect x="33" y="23" width="5" height="12" rx="2.5" fill="currentColor"/>
+                <path d="M35 34c0 4-3 6-8 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="25" cy="40" r="2" fill="currentColor"/>
+              </svg>
+              <span class="online-dot"></span>
+            </div>
+            <div>
+              <h2>Customer Support</h2>
+              <p><span></span> Online · Replies instantly</p>
+            </div>
+          </div>
+          <button id="resetButton" class="icon-button" type="button" aria-label="Start a new conversation" title="Start over">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 11a8.1 8.1 0 1 0-2.4 5.8M20 4v7h-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </header>
+
+        <div id="chatMessages" class="chat-messages" aria-live="polite" aria-label="Conversation"></div>
+
+        <div class="composer-wrap">
+          <div id="quickReplies" class="quick-replies" aria-label="Suggested questions"></div>
+          <form id="chatForm" class="composer">
+            <label for="messageInput" class="sr-only">Type your question</label>
+            <input
+              id="messageInput"
+              type="text"
+              placeholder="Type your question..."
+              autocomplete="off"
+              maxlength="300"
+              required
+            >
+            <button type="submit" aria-label="Send message">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m4 4 17 8-17 8 3-8zM7 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </form>
+          <p class="privacy-note">
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <rect x="4" y="8" width="12" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M7 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+            Please don't share passwords or full payment details.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="chatbot.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
